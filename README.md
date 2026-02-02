@@ -1,6 +1,6 @@
 # 📊 CaseInsights AI: Predictive Case Management & Automated Analytics
 
-**CaseInsights AI** is a full-stack solution that combines predictive modeling, real-time API deployment, and AI-powered business insights. It predicts whether a case will be **Resolved** or **Not Resolved** and generates analytics-based summaries for decision-making.
+**CaseInsights AI** is a solution that combines predictive modeling, real-time API deployment, and AI-powered business insights. It predicts whether a case will be **Resolved** or **Not Resolved** and generates analytics-based summaries for decision-making.
 
 ---
 
